@@ -115,3 +115,33 @@ ul li a:hover{
     margin-right: -60px;
     font-size: 40px;
 }
+
+.section {
+    width: 80%;
+    margin: 40px auto;
+    padding: 30px;
+    background: #f4f4f4;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.section h2{
+    color: rgb(230, 104, 59);
+    margin-bottom: 15px;
+}
+
+.section p{
+    font-size: 17px;
+    line-height: 1.6;
+    color: #333;
+}
+
+.skills-list{
+    margin-top: 15px;
+    margin-left: 25px;
+}
+
+.skills-list li{
+    margin: 9px 0;
+    font-size: 17px;
+}
