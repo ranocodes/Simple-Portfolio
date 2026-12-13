@@ -136,12 +136,23 @@ ul li a:hover{
     color: #333;
 }
 
-.skills-list{
+.skills-list, .work-list{
     margin-top: 15px;
     margin-left: 25px;
 }
 
-.skills-list li{
+.skills-list li, .work-list li{
     margin: 9px 0;
     font-size: 17px;
+}
+.co{
+    text-align: center;
+}
+.link{
+    text-decoration: none;
+    color: rgb(230, 104, 59);
+}
+
+.link:hover{
+    color: rgb(187, 109, 81);
 }
