@@ -1,4 +1,4 @@
-![Simple Portfolio Screenshot](screenshoot.png)
+![Simple Portfolio Screenshot](screenshoots.png)
 
 # Simple Portfolio
 
