@@ -1,9 +1,6 @@
 ![Simple Portfolio Screenshot](screenshoots.png)
 
-# Simple Portfolio
-
-A personal portfolio website built with HTML and CSS. Designed to showcase personal information, skills, projects, and contact details through a simple web interface.
-
+This is a  personal portfolio website I built for myself using HTML and CSS. I built it to showcase  my skills,projects and most importantly improve my frontend development skills
 ## Development
 
 1. Clone the repository:
@@ -17,11 +14,4 @@ A personal portfolio website built with HTML and CSS. Designed to showcase perso
 
 ## Motivation
 
-I built this project to practice frontend development and explore how HTML and CSS work together to create a personal portfolio website.
-
-### Notes
-
-- `index.html` contains the website structure and content.
-- `style.css` handles the styling and layout.
-- Image assets are stored in the project root.
-- The website is deployed on [Vercel](https://portfolio-tau-eight-ff83nxsmc9.vercel.app/).
+I built this project to practice frontend dev when I joined Hackclub Phantom, but sadly I've been making some msitake that makes it hard for the project to be accepted,nevertherless i learned alot through out the process and i realy enjoyed it
